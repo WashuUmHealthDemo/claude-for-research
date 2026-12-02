@@ -12,7 +12,7 @@
   <i>Your Research Workflow Called. AI Can Help! Part 2: Putting Claude to Work for Your Research</i><br>
   December 9, 2026 · 12:00–1:00 pm CT<br><br>
   Hosted by the <b>mHealth Research Core (MHRC)</b>, Institute of Clinical and Translational Sciences (ICTS)<br>
-  Presented by <b>WashU IT Enterprise AI</b>
+  Presented by <b>Steve Sparks</b>, Director &amp; AI Platform Architect, WashU IT Enterprise AI
 </p>
 
 > [!IMPORTANT]
