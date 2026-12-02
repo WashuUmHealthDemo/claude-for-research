@@ -1,0 +1,121 @@
+pid,arm,age,role,pss_baseline,phq9_baseline,phq9_week8,app_sessions_completed,dropped_out,sex,mean_sleep_efficiency,sleep_regularity_index
+P001,app,22,Resident/fellow,16.0,4.0,0.0,49,0,M,87.3,0.99
+P002,app,29,Graduate student,15.0,9.0,7.0,17,0,F,82.6,0.99
+P003,control,32,Graduate student,27.0,12.0,13.0,0,0,F,83.2,0.87
+P004,control,27,Graduate student,21.0,13.0,12.0,19,0,F,77.8,0.73
+P005,control,21,Resident/fellow,16.0,13.0,12.0,40,0,F,85.3,0.84
+P006,control,21,Nurse,17.0,9.0,9.0,32,0,F,87.8,0.57
+P007,app,31,Graduate student,20.0,9.0,3.0,36,0,F,83.3,0.65
+P008,control,21,Graduate student,15.0,7.0,3.0,21,0,F,81.6,0.99
+P009,control,32,Nurse,21.0,12.0,,11,1,M,91.2,0.95
+P010,app,31,Graduate student,17.0,4.0,0.0,52,0,M,90.6,0.86
+P011,app,25,Research staff,29.0,6.0,0.0,18,0,F,85.6,0.57
+P012,control,24,Resident/fellow,25.0,18.0,17.0,26,0,F,85.4,0.5
+P013,app,27,Resident/fellow,17.0,4.0,,15,1,F,91.6,0.58
+P014,app,29,Graduate student,21.0,5.0,2.0,42,0,M,91.3,0.89
+P015,control,23,Resident/fellow,14.0,5.0,4.0,31,0,F,78.3,0.96
+P016,app,24,Graduate student,14.0,7.0,1.0,18,0,F,79.5,0.62
+P017,control,32,Research staff,18.0,13.0,16.0,36,0,M,71.6,0.75
+P018,app,29,Resident/fellow,15.0,3.0,0.0,25,0,F,89.1,0.64
+P019,control,33,Research staff,21.0,13.0,13.0,14,0,M,82.8,0.88
+P020,app,32,Graduate student,12.0,15.0,9.0,15,0,M,80.8,0.78
+P021,control,32,Graduate student,25.0,13.0,11.0,22,0,M,84.0,0.95
+P022,control,22,Nurse,19.0,4.0,6.0,18,0,F,83.6,0.71
+P023,control,28,Nurse,14.0,3.0,2.0,30,0,M,81.4,0.88
+P024,control,32,Graduate student,23.0,3.0,3.0,8,0,F,92.5,0.58
+P025,app,28,Research staff,23.0,17.0,15.0,38,0,F,77.5,0.44
+P026,control,25,Graduate student,16.0,9.0,6.0,52,0,F,84.1,0.73
+P027,app,28,Graduate student,27.0,20.0,17.0,25,0,F,79.1,0.48
+P028,app,36,Research staff,24.0,17.0,15.0,8,0,F,82.7,0.54
+P029,control,31,Graduate student,30.0,10.0,10.0,19,0,F,85.5,0.81
+P030,app,24,Research staff,31.0,8.0,1.0,52,0,M,82.0,0.56
+P031,control,23,Research staff,14.0,17.0,16.0,39,0,F,79.8,0.72
+P032,control,25,Resident/fellow,27.0,16.0,18.0,30,0,F,82.7,0.79
+P033,control,33,Graduate student,27.0,10.0,10.0,6,0,M,82.7,0.82
+P034,app,30,Graduate student,25.0,11.0,6.0,47,0,M,82.9,0.72
+P035,control,26,Graduate student,26.0,7.0,6.0,41,0,M,81.9,0.59
+P036,app,28,Resident/fellow,17.0,7.0,7.0,29,0,F,82.3,0.45
+P037,control,34,Nurse,19.0,5.0,3.0,15,0,F,87.3,0.56
+P038,app,27,Research staff,16.0,3.0,0.0,44,0,M,86.4,0.52
+P039,control,36,Research staff,15.0,12.0,10.0,33,0,F,80.4,0.42
+P040,app,29,Graduate student,24.0,11.0,11.0,22,0,F,76.8,0.84
+P041,control,34,Resident/fellow,22.0,7.0,,24,1,F,81.4,0.4
+P042,app,22,Graduate student,22.0,9.0,8.0,24,0,F,77.0,0.58
+P043,app,26,Graduate student,15.0,3.0,,15,1,M,88.7,0.97
+P044,app,21,Resident/fellow,16.0,15.0,,22,1,F,76.6,0.54
+P045,control,27,Graduate student,14.0,8.0,4.0,46,0,M,80.9,0.7
+P046,app,28,Graduate student,18.0,8.0,8.0,27,0,F,83.9,0.79
+P047,control,28,Graduate student,22.0,15.0,17.0,33,0,F,83.4,0.71
+P048,control,29,Resident/fellow,18.0,4.0,8.0,19,0,M,83.1,0.84
+P049,app,31,Graduate student,19.0,11.0,5.0,46,0,F,90.5,0.62
+P050,control,29,Graduate student,28.0,21.0,20.0,23,0,F,85.0,0.95
+P051,app,21,Graduate student,21.0,12.0,11.0,24,0,F,76.6,0.54
+P052,control,27,Graduate student,12.0,11.0,8.0,44,0,M,77.7,0.65
+P053,control,32,Resident/fellow,21.0,6.0,7.0,47,0,F,82.6,0.93
+P054,app,24,Resident/fellow,16.0,13.0,14.0,20,0,F,88.4,0.4
+P055,control,28,Graduate student,20.0,8.0,7.0,31,0,M,90.4,0.81
+P056,control,23,Nurse,28.0,12.0,14.0,26,0,F,84.9,0.63
+P057,app,23,Nurse,31.0,7.0,0.0,46,0,M,82.7,0.84
+P058,control,33,Research staff,21.0,11.0,11.0,16,0,M,80.8,0.57
+P059,control,27,Nurse,26.0,13.0,15.0,33,0,M,79.0,0.51
+P060,control,26,Resident/fellow,24.0,7.0,5.0,15,0,F,74.6,0.99
+P061,app,21,Graduate student,24.0,14.0,12.0,31,0,F,85.3,0.49
+P062,app,30,Graduate student,20.0,3.0,1.0,33,0,M,89.5,0.54
+P063,app,27,Resident/fellow,18.0,6.0,6.0,27,0,M,80.8,0.54
+P064,app,32,Research staff,17.0,9.0,7.0,18,0,M,80.7,0.69
+P065,app,26,Research staff,21.0,10.0,7.0,40,0,M,81.3,0.48
+P066,control,27,Graduate student,21.0,3.0,,16,1,F,79.6,0.63
+P067,control,28,Graduate student,25.0,17.0,,20,1,F,79.3,0.86
+P068,control,32,Resident/fellow,19.0,6.0,9.0,28,0,F,78.1,0.64
+P069,app,25,Graduate student,20.0,21.0,19.0,41,0,F,91.5,0.9
+P070,control,28,Graduate student,16.0,9.0,5.0,47,0,F,73.8,0.54
+P071,control,33,Research staff,26.0,10.0,,17,1,F,78.9,0.81
+P072,app,25,Graduate student,23.0,14.0,8.0,33,0,F,85.7,0.78
+P073,app,29,Research staff,16.0,17.0,12.0,55,0,M,83.3,0.99
+P074,app,28,Resident/fellow,27.0,8.0,1.0,27,0,F,82.1,0.52
+P075,app,27,Graduate student,29.0,15.0,10.0,11,0,F,77.4,0.93
+P076,control,23,Research staff,24.0,9.0,,24,1,F,82.9,0.77
+P077,control,23,Resident/fellow,21.0,19.0,15.0,37,0,M,85.7,0.83
+P078,app,35,Graduate student,20.0,12.0,11.0,3,0,F,89.5,0.93
+P079,control,24,Nurse,22.0,13.0,9.0,40,0,F,84.7,0.89
+P080,app,32,Research staff,26.0,18.0,14.0,44,0,F,84.2,0.44
+P081,app,34,Graduate student,25.0,8.0,2.0,28,0,M,86.6,0.65
+P082,control,27,Nurse,20.0,16.0,15.0,49,0,M,79.4,0.42
+P083,control,22,Research staff,24.0,13.0,13.0,53,0,M,81.8,0.98
+P084,control,23,Graduate student,23.0,5.0,4.0,18,0,F,82.6,0.7
+P085,app,34,Graduate student,18.0,8.0,0.0,50,0,F,84.0,0.72
+P086,control,25,Graduate student,17.0,11.0,11.0,42,0,M,83.0,0.88
+P087,control,23,Nurse,16.0,10.0,4.0,23,0,F,74.0,0.71
+P088,control,33,Graduate student,16.0,11.0,12.0,18,0,M,87.1,0.5
+P089,app,32,Resident/fellow,20.0,7.0,4.0,34,0,M,89.3,0.68
+P090,app,33,Graduate student,22.0,6.0,4.0,35,0,M,86.1,0.73
+P091,app,29,Resident/fellow,29.0,19.0,13.0,30,0,M,82.7,0.47
+P092,app,31,Research staff,21.0,10.0,10.0,13,0,F,80.0,0.6
+P093,app,33,Graduate student,28.0,4.0,5.0,16,0,F,81.4,0.48
+P094,control,29,Graduate student,14.0,17.0,13.0,32,0,F,88.8,0.82
+P095,app,24,Nurse,27.0,9.0,5.0,51,0,F,89.2,0.7
+P096,control,28,Research staff,19.0,11.0,11.0,15,0,M,80.9,0.93
+P097,control,27,Graduate student,18.0,14.0,12.0,52,0,M,80.4,0.74
+P098,app,34,Graduate student,19.0,7.0,3.0,19,0,M,89.0,0.88
+P099,app,25,Nurse,18.0,11.0,3.0,52,0,M,85.2,0.59
+P100,app,29,Graduate student,19.0,14.0,6.0,46,0,F,83.2,0.95
+P101,control,27,Graduate student,14.0,10.0,8.0,27,0,M,78.3,0.9
+P102,control,35,Nurse,27.0,9.0,11.0,27,0,F,79.0,0.89
+P103,app,23,Research staff,27.0,17.0,17.0,36,0,F,81.2,0.94
+P104,app,28,Graduate student,15.0,7.0,1.0,51,0,F,89.6,0.44
+P105,app,37,Graduate student,20.0,7.0,1.0,36,0,M,92.3,0.84
+P106,app,25,Resident/fellow,23.0,10.0,5.0,15,0,F,84.0,0.61
+P107,control,28,Graduate student,27.0,16.0,16.0,11,0,F,83.3,0.76
+P108,app,29,Resident/fellow,18.0,11.0,9.0,37,0,F,87.2,0.67
+P109,app,35,Nurse,18.0,16.0,7.0,33,0,F,88.1,0.57
+P110,app,29,Graduate student,23.0,7.0,2.0,30,0,M,87.9,0.83
+P111,app,25,Resident/fellow,18.0,18.0,13.0,28,0,F,86.4,0.95
+P112,app,29,Graduate student,20.0,17.0,14.0,31,0,F,86.3,0.98
+P113,control,31,Research staff,18.0,9.0,12.0,30,0,M,77.3,0.94
+P114,control,37,Graduate student,16.0,9.0,9.0,37,0,M,82.0,0.94
+P115,control,29,Graduate student,16.0,6.0,4.0,24,0,F,85.7,0.48
+P116,app,27,Nurse,20.0,16.0,10.0,16,0,F,76.1,0.71
+P117,control,34,Research staff,20.0,9.0,8.0,33,0,F,84.6,0.69
+P118,app,31,Research staff,23.0,8.0,5.0,37,0,F,80.0,0.7
+P119,control,21,Graduate student,16.0,9.0,7.0,10,0,F,80.0,0.69
+P120,control,36,Graduate student,18.0,19.0,17.0,48,0,M,83.7,0.58

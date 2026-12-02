@@ -1,0 +1,123 @@
+pid,arm,age,sex,role,site,pss_baseline,phq9_baseline,gad7_baseline,phq9_week4,phq9_week8,gad7_week8,pss_week8,app_sessions_completed,dropped_out
+P066,control,27,F,Graduate student,Danforth,21.0,3.0,4.0,0.0,,,,16,1
+P099,app,25,M,Nurse,Medical Campus,18.0,11.0,12.0,6.0,3.0,8.0,13.0,52,0
+P082,control,27,male,Nurse,Danforth,20.0,16.0,12.0,14.0,15.0,9.0,19.0,49,0
+P077,control,23,M,Resident/fellow,Medical Campus,21.0,19.0,14.0,15.0,15.0,12.0,19.0,37,0
+P105,app,37,M,Graduate student,Danforth,20.0,7.0,6.0,5.0,1.0,0.0,16.0,36,0
+P089,app,32,M,Resident/fellow,Medical Campus,20.0,7.0,4.0,4.0,4.0,2.0,18.0,34,0
+P006,control,21,F,Nurse,Danforth,17.0,9.0,9.0,8.0,9.0,9.0,16.0,32,0
+P060,control,26,F,Resident/fellow,Medical Campus,24.0,7.0,6.0,5.0,5.0,2.0,28.0,15,0
+P096,control,28,M,Research staff,Danforth,19.0,11.0,9.0,11.0,11.0,8.0,18.0,15,0
+P108,app,29,female,Resident/fellow,Medical Campus,18.0,11.0,8.0,10.0,9.0,6.0,15.0,37,0
+P063,app,27,male,Resident/fellow,Medical Campus,18.0,6.0,10.0,7.0,6.0,12.0,20.0,27,0
+P120,control,36,M,Graduate student,Medical Campus,18.0,19.0,13.0,16.0,17.0,12.0,20.0,48,0
+P041,control,34,F,Resident/fellow,Medical Campus,22.0,7.0,9.0,6.0,,,,24,1
+P014,app,29,M,Graduate student,Danforth,21.0,5.0,5.0,5.0,2.0,0.0,14.0,42,0
+P092,app,31,F,Research staff,Danforth,21.0,10.0,10.0,8.0,10.0,10.0,22.0,13,0
+P023,control,28,male,Nurse,Medical Campus,14.0,3.0,4.0,2.0,2.0,4.0,17.0,30,0
+P080,app,32,F,Research staff,Medical Campus,26.0,18.0,13.0,17.0,14.0,8.0,23.0,44,0
+P106,app,25,female,Resident/fellow,Danforth,23.0,10.0,10.0,7.0,5.0,7.0,22.0,15,0
+P042,app,220,F,Graduate student,Medical Campus,22.0,9.0,10.0,8.0,8.0,10.0,16.0,24,0
+P050,control,29,F,Graduate student,Danforth,28.0,21.0,13.0,17.0,20.0,16.0,25.0,23,0
+P117,control,34,F,Research staff,Danforth,20.0,9.0,4.0,7.0,8.0,2.0,18.0,33,0
+P051,app,21,F,Graduate student,Danforth,21.0,12.0,9.0,8.0,11.0,9.0,17.0,24,0
+P016,app,24,F,Graduate student,Danforth,14.0,7.0,9.0,5.0,1.0,7.0,7.0,18,0
+P046,app,28,F,Graduate student,Medical Campus,18.0,8.0,9.0,7.0,8.0,9.0,21.0,27,0
+P021,control,32,male,Graduate student,Danforth,25.0,13.0,12.0,13.0,11.0,11.0,27.0,22,0
+P027,app,28,Female,Graduate student,Danforth,27.0,20.0,14.0,19.0,17.0,10.0,29.0,25,0
+P112,app,29,F,Graduate student,Danforth,20.0,17.0,15.0,14.0,14.0,14.0,14.0,31,0
+P113,control,31,M,Research staff,Medical Campus,18.0,9.0,9.0,12.0,12.0,8.0,21.0,30,0
+P088,control,33,M,Graduate student,Danforth,16.0,11.0,9.0,15.0,12.0,11.0,13.0,18,0
+P047,control,28,F,Graduate student,Medical Campus,22.0,15.0,12.0,17.0,17.0,16.0,22.0,33,0
+P107,control,28,F,Graduate student,Danforth,27.0,16.0,9.0,16.0,16.0,10.0,33.0,11,0
+P083,control,22,M,Research staff,Danforth,24.0,13.0,9.0,15.0,13.0,5.0,21.0,53,0
+P044,app,21,F,Resident/fellow,Medical Campus,16.0,15.0,14.0,,,,,22,1
+P013,app,27,F,Resident/fellow,Medical Campus,17.0,4.0,6.0,4.0,,,,15,1
+P072,app,25,Female,Graduate student,Danforth,23.0,14.0,12.0,10.0,8.0,6.0,21.0,33,0
+P012,control,24,F,Resident/fellow,Medical Campus,25.0,18.0,13.0,16.0,17.0,10.0,25.0,26,0
+P055,control,28,M,Graduate student,Danforth,20.0,8.0,8.0,8.0,7.0,4.0,17.0,31,0
+P059,control,27,M,Nurse,Medical Campus,26.0,13.0,8.0,16.0,15.0,9.0,30.0,33,0
+P019,control,33,male,Research staff,Danforth,21.0,13.0,11.0,13.0,13.0,11.0,19.0,14,0
+P075,app,27,F,Graduate student,Medical Campus,29.0,15.0,11.0,12.0,10.0,9.0,24.0,11,0
+P003,control,32,F,Graduate student,Medical Campus,27.0,12.0,9.0,14.0,13.0,11.0,33.0,0,0
+P071,control,33,F,Research staff,Danforth,26.0,10.0,6.0,,,,,17,1
+P018,app,29,female,Resident/fellow,Danforth,15.0,3.0,1.0,1.0,0.0,0.0,13.0,25,0
+P030,app,24,M,Research staff,Danforth,31.0,8.0,9.0,4.0,1.0,4.0,28.0,52,0
+P078,app,35,F,Graduate student,Medical Campus,20.0,12.0,11.0,12.0,11.0,8.0,16.0,3,0
+P038,app,27,M,Research staff,Medical Campus,16.0,3.0,0.0,4.0,0.0,0.0,11.0,44,0
+P031,control,23,female,Research staff,Danforth,14.0,17.0,13.0,17.0,16.0,14.0,18.0,39,0
+P053,control,32,F,Resident/fellow,Medical Campus,21.0,6.0,6.0,7.0,7.0,7.0,20.0,47,0
+P052,control,27,M,Graduate student,Danforth,12.0,11.0,9.0,11.0,8.0,9.0,10.0,44,0
+P081,app,34,M,Graduate student,Danforth,25.0,8.0,9.0,6.0,2.0,5.0,19.0,28,0
+P087,control,23,Female,Nurse,Medical Campus,16.0,10.0,8.0,10.0,4.0,4.0,12.0,23,0
+P095,app,24,F,Nurse,Medical Campus,27.0,9.0,6.0,8.0,5.0,0.0,25.0,51,0
+P094,control,29,female,Graduate student,Medical Campus,14.0,17.0,15.0,17.0,13.0,15.0,9.0,32,0
+P028,app,36,F,Research staff,Medical Campus,24.0,17.0,12.0,16.0,15.0,7.0,27.0,8,0
+P004,control,27,F,Graduate student,Danforth,21.0,13.0,6.0,12.0,12.0,8.0,16.0,19,0
+P034,app,30,M,Graduate student,Medical Campus,25.0,11.0,6.0,9.0,6.0,7.0,22.0,47,0
+P067,control,28,F,Graduate student,Danforth,25.0,17.0,15.0,15.0,,,,20,1
+P037,control,34,female,Nurse,Medical Campus,19.0,5.0,1.0,1.0,3.0,0.0,17.0,15,0
+P022,control,22,F,Nurse,Danforth,19.0,4.0,0.0,5.0,6.0,0.0,14.0,18,0
+P033,control,33,M,Graduate student,Danforth,27.0,10.0,15.0,12.0,10.0,17.0,23.0,6,0
+P088,control,33,M,Graduate student,Danforth,16.0,11.0,9.0,15.0,12.0,11.0,13.0,18,0
+P029,control,31,F,Graduate student,Danforth,30.0,10.0,10.0,9.0,10.0,8.0,30.0,19,0
+P115,control,29,F,Graduate student,Medical Campus,16.0,6.0,6.0,4.0,4.0,8.0,16.0,24,0
+P101,control,27,M,Graduate student,Danforth,14.0,10.0,11.0,7.0,8.0,12.0,13.0,27,0
+P086,control,25,M,Graduate student,Medical Campus,17.0,11.0,5.0,12.0,11.0,4.0,16.0,42,0
+P098,app,34,M,Graduate student,Medical Campus,19.0,7.0,6.0,5.0,3.0,2.0,15.0,19,0
+P036,app,28,F,Resident/fellow,Danforth,17.0,7.0,9.0,9.0,7.0,10.0,15.0,29,0
+P011,app,25,F,Research staff,Medical Campus,29.0,6.0,11.0,4.0,0.0,6.0,23.0,18,0
+P111,app,25,F,Resident/fellow,Danforth,18.0,18.0,11.0,16.0,13.0,6.0,15.0,28,0
+P114,control,37,M,Graduate student,Danforth,16.0,9.0,6.0,8.0,9.0,6.0,18.0,37,0
+P032,control,25,female,Resident/fellow,Medical Campus,27.0,16.0,13.0,16.0,18.0,14.0,26.0,30,0
+P017,control,32,M,Research staff,Danforth,18.0,13.0,13.0,15.0,16.0,14.0,22.0,36,0
+P085,app,34,F,Graduate student,Danforth,18.0,8.0,9.0,3.0,0.0,3.0,15.0,50,0
+P002,app,29,female,Graduate student,Medical Campus,15.0,9.0,8.0,6.0,7.0,8.0,12.0,17,0
+P102,control,35,F,Nurse,Danforth,27.0,9.0,8.0,9.0,11.0,10.0,33.0,27,0
+P110,app,29,M,Graduate student,Medical Campus,23.0,7.0,6.0,4.0,2.0,4.0,24.0,30,0
+P118,app,31,F,Research staff,Danforth,23.0,8.0,5.0,7.0,5.0,3.0,17.0,37,0
+P010,app,31,M,Graduate student,Danforth,17.0,4.0,0.0,1.0,0.0,0.0,14.0,52,0
+P005,control,21,F,Resident/fellow,Medical Campus,16.0,13.0,10.0,13.0,12.0,8.0,14.0,40,0
+P039,control,36,F,Research staff,Danforth,15.0,12.0,7.0,14.0,10.0,7.0,14.0,33,0
+P079,control,24,F,Nurse,Medical Campus,22.0,13.0,5.0,11.0,9.0,2.0,18.0,40,0
+P074,app,28,F,Resident/fellow,Medical Campus,27.0,8.0,9.0,3.0,1.0,5.0,17.0,27,0
+P109,app,35,F,Nurse,Danforth,18.0,16.0,16.0,13.0,7.0,14.0,14.0,33,0
+P035,control,26,male,Graduate student,Danforth,26.0,7.0,9.0,7.0,6.0,10.0,26.0,41,0
+P065,app,26,M,Research staff,Danforth,21.0,10.0,10.0,8.0,7.0,11.0,19.0,40,0
+P062,app,30,M,Graduate student,Danforth,20.0,3.0,3.0,5.0,1.0,0.0,18.0,33,0
+P054,app,24,female,Resident/fellow,Medical Campus,16.0,13.0,9.0,12.0,14.0,6.0,17.0,20,0
+P097,control,27,M,Graduate student,Medical Campus,18.0,14.0,9.0,12.0,12.0,13.0,19.0,52,0
+P025,app,28,Female,Research staff,Medical Campus,23.0,17.0,17.0,15.0,15.0,14.0,24.0,38,0
+P057,app,23,M,Nurse,Danforth,31.0,7.0,8.0,5.0,0.0,4.0,28.0,46,0
+P070,control,28,F,Graduate student,Medical Campus,16.0,9.0,11.0,7.0,5.0,9.0,14.0,47,0
+P064,app,32,M,Research staff,Danforth,17.0,9.0,7.0,8.0,7.0,7.0,18.0,18,0
+P100,app,29,F,Graduate student,Medical Campus,19.0,14.0,12.0,8.0,6.0,4.0,13.0,46,0
+P061,app,21,F,Graduate student,Danforth,24.0,14.0,10.0,14.0,12.0,6.0,21.0,31,0
+P020,app,32,M,Graduate student,Danforth,12.0,15.0,10.0,12.0,9.0,6.0,9.0,15,0
+P007,app,31,F,Graduate student,Danforth,20.0,9.0,7.0,7.0,3.0,2.0,11.0,36,0
+P056,control,23,F,Nurse,Medical Campus,28.0,12.0,10.0,15.0,14.0,13.0,33.0,26,0
+P076,control,23,F,Research staff,Medical Campus,24.0,9.0,2.0,9.0,,,,24,1
+P001,app,22,male,Resident/fellow,Medical Campus,16.0,4.0,7.0,2.0,0.0,3.0,11.0,49,0
+P045,control,27,M,Graduate student,Medical Campus,14.0,8.0,6.0,10.0,4.0,4.0,12.0,46,0
+P008,control,21,F,Graduate student,Medical Campus,15.0,7.0,4.0,7.0,3.0,5.0,12.0,21,0
+P049,app,31,F,Graduate student,Danforth,19.0,11.0,6.0,7.0,5.0,2.0,17.0,46,0
+P017,control,32,M,Research staff,Danforth,18.0,13.0,13.0,15.0,16.0,14.0,22.0,36,0
+P103,app,23,F,Research staff,Medical Campus,27.0,17.0,13.0,17.0,17.0,12.0,24.0,36,0
+P040,app,29,F,Graduate student,Medical Campus,24.0,11.0,10.0,10.0,11.0,7.0,23.0,22,0
+P009,control,32,M,Nurse,Danforth,21.0,12.0,7.0,,,,,11,1
+P091,app,29,M,Resident/fellow,Medical Campus,29.0,19.0,17.0,16.0,13.0,13.0,25.0,30,0
+P043,app,26,M,Graduate student,Danforth,15.0,3.0,0.0,,,,,15,1
+P090,app,33,M,Graduate student,Medical Campus,22.0,6.0,4.0,7.0,4.0,1.0,20.0,35,0
+P073,app,29,M,Research staff,Medical Campus,16.0,17.0,11.0,13.0,12.0,8.0,8.0,55,0
+P116,app,27,F,Nurse,Medical Campus,20.0,16.0,11.0,13.0,10.0,8.0,13.0,16,0
+P015,control,23,F,Resident/fellow,Danforth,14.0,5.0,6.0,8.0,4.0,1.0,17.0,31,0
+P058,control,33,male,Research staff,Medical Campus,21.0,11.0,4.0,10.0,11.0,6.0,20.0,16,0
+P093,app,33,F,Graduate student,Danforth,28.0,4.0,5.0,5.0,5.0,8.0,28.0,16,0
+P104,app,28,F,Graduate student,Danforth,15.0,7.0,7.0,3.0,1.0,2.0,7.0,51,0
+P024,control,32,F,Graduate student,Danforth,23.0,3.0,3.0,5.0,3.0,4.0,24.0,8,0
+P084,control,23,F,Graduate student,Medical Campus,23.0,5.0,4.0,5.0,4.0,5.0,26.0,18,0
+P068,control,32,F,Resident/fellow,Medical Campus,19.0,6.0,8.0,6.0,9.0,12.0,22.0,28,0
+P119,control,21,F,Graduate student,Medical Campus,16.0,9.0,7.0,7.0,7.0,4.0,13.0,10,0
+P026,control,25,F,Graduate student,Danforth,16.0,9.0,6.0,10.0,6.0,4.0,14.0,52,0
+P069,app,25,female,Graduate student,Danforth,20.0,21.0,17.0,22.0,19.0,14.0,15.0,41,0
+P048,control,29,M,Resident/fellow,Danforth,18.0,4.0,9.0,6.0,8.0,9.0,23.0,19,0

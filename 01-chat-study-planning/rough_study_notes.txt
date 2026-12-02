@@ -1,0 +1,16 @@
+STEADY-2 ideas -- scribbled after lab mtg (FICTIONAL, for demo)
+
+- STEADY pilot looked good?? PHQ dropped more in app arm, sleep eff went up after wk 2
+- adherence matters a LOT -- people who did more sessions did better. but who drops off and why
+- next: bigger trial, maybe 3 arms? app / app + coaching / control.  coaching = text msgs from a peer coach? or nurse? $$$
+- population: grad students + residents + nurses again? residents schedules are insane, nights. maybe just residents & nurses -- shift workers is the interesting part
+- wearables -- the oura-type rings vs fitbit, need to decide. IRB will ask about data going to vendor cloud
+- EMA 3x/day was too much, response rate tanked in control by wk 6 (~40%). 2x/day? burst design?
+- blood draws baseline + wk8 -- CRP/IL-6 trended down in high adherers. include again? adds cost + burden. maybe dried blood spots at home??
+- primary outcome PHQ-9 or sleep? reviewers last time said "pick one"
+- n?? need power calc. pilot effect was big but pilots always are
+- recruitment: GME office, nursing leadership. incentives -- $ per week of data?
+- R01 vs R21 -- timeline. resubmission deadline is feb?
+- co-I mentioned a just-in-time adaptive angle (send help when stress spikes) -- cool but complex
+- data mgmt: REDCap for surveys, wearable API -> ? , need DSMB? probably not for behavioral
+- don't forget: equity -- night shift workers are more likely to be ... (look up)
